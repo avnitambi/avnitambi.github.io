@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Avni Tambi, MBBS, is a clinical researcher at Penn Medicine with interests in cardiac electrophysiology, cardiovascular outcomes, global health, and medical education.">
+<title>Avni Tambi, MBBS | Cardiac Electrophysiology Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --color-dark:#101329;
+    --color-dark-secondary:#292c50;
+    --color-accent:#605b8c;
+    --color-light:#bac5dc;
+    --color-bg:#edf0fa;
+    --color-white:#ffffff;
+    --radius:8px;
+    --shadow:0 10px 30px rgba(16,19,41,0.08);
+    --max-width:980px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--color-dark-secondary);
+    background:var(--color-bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;color:var(--color-dark);line-height:1.25}
+  a{color:var(--color-accent);text-decoration:none;transition:color .2s ease}
+  a:hover{color:var(--color-dark)}
+  img{max-width:100%;display:block;border-radius:var(--radius)}
+  .skip-to-content{
+    position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;
+  }
+  .skip-to-content:focus{position:static;width:auto;height:auto;padding:10px 16px;background:var(--color-dark);color:var(--color-white);z-index:10000;border-radius:4px}
+  .container{max-width:var(--max-width);margin:0 auto;padding:0 24px}
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:100;background:rgba(237,240,250,0.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--color-light)
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
+  .brand{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:1.35rem;color:var(--color-dark);text-decoration:none}
+  .brand:hover{color:var(--color-accent)}
+  nav{display:flex;gap:24px;align-items:center}
+  nav a{font-weight:500;font-size:0.95rem;color:var(--color-dark-secondary);text-decoration:none}
+  nav a:hover{color:var(--color-accent)}
+  nav a.active{color:var(--color-accent)}
+  .nav-toggle{display:none;background:none;border:none;color:var(--color-dark);font-size:1.5rem;cursor:pointer}
+  /* Hero */
+  .hero{
+    padding:64px 24px 52px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:var(--max-width);margin:0 auto
+  }
+  .hero .photo{position:relative}
+  .hero img{width:100%;max-width:320px;border-radius:50%;border:4px solid var(--color-white);box-shadow:var(--shadow);margin:0 auto}
+  .hero h1{font-size:2.4rem;font-weight:700;letter-spacing:-0.5px;margin-bottom:8px}
+  .hero .tag{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.2rem;color:var(--color-accent);margin-bottom:14px;display:block}
+  .hero p{font-size:1rem;color:var(--color-dark-secondary);max-width:440px;margin-bottom:22px}
+  .cta-group{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:6px;font-weight:600;font-size:0.95rem;border:1px solid transparent;cursor:pointer;transition:all .2s ease;text-decoration:none
+  }
+  .btn-primary{background:var(--color-dark);color:var(--color-white)}
+  .btn-primary:hover{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-white)}
+  .btn-outline{background:transparent;color:var(--color-dark);border-color:var(--color-dark)}
+  .btn-outline:hover{background:var(--color-dark);color:var(--color-white)}
+  .btn-linkedin{background:var(--color-dark);color:var(--color-white)}
+  .btn-linkedin:hover{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-white)}
+  /* Section base */
+  section{padding:56px 24px}
+  .section-head{text-align:center;max-width:620px;margin:0 auto 44px}
+  .section-head h2{font-size:1.8rem;margin-bottom:10px}
+  .section-head p{color:var(--color-accent);font-size:1rem}
+  .grid{display:grid;gap:20px}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--color-white);border:1px solid var(--color-light);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .card h3{font-size:1.1rem;margin-bottom:8px}
+  .card p{font-size:0.92rem;color:#5b5f77;margin-bottom:8px}
+  .card .meta{font-size:0.82rem;color:var(--color-accent);font-weight:600;display:block;margin-bottom:8px}
+  .two-col{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:start}
+  @media(max-width:768px){
+    .hero{grid-template-columns:1fr;gap:28px;text-align:center;padding:48px 20px 36px}
+    .hero p{max-width:100%;margin:0 auto 22px}
+    .cta-group{justify-content:center}
+    nav{position:absolute;top:100%;left:0;right:0;background:var(--color-white);flex-direction:column;padding:20px;box-shadow:var(--shadow);display:none;border-bottom:1px solid var(--color-light)}
+    nav.open{display:flex}
+    .nav-toggle{display:block}
+    .two-col{grid-template-columns:1fr}
+    .section-head h2{font-size:1.6rem}
+  }
+  /* About */
+  .bio p{margin-bottom:16px;color:#434866;font-size:1rem}
+  .affiliation{background:var(--color-dark);color:var(--color-white);padding:18px;border-radius:var(--radius);margin-top:16px}
+  .affiliation strong{display:block;font-size:1.05rem;margin-bottom:6px}
+  .sidebar h4{font-size:1rem;margin-bottom:12px;color:var(--color-dark)}
+  .skill-list{list-style:none}
+  .skill-list li{margin-bottom:7px;font-size:0.92rem;color:#434866;position:relative;padding-left:16px}
+  .skill-list li::before{content:"\2022";color:var(--color-accent);position:absolute;left:0;font-weight:700}
+  /* Research */
+  .research-intro{max-width:620px;margin:0 auto 32px;color:#434866;font-size:1rem;text-align:center}
+  .interest-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .interest-item{border-left:3px solid var(--color-accent);padding-left:16px}
+  .interest-item h4{font-size:0.95rem;margin-bottom:6px;color:var(--color-dark)}
+  .interest-item p{font-size:0.85rem;color:#5b5f77}
+  /* Publications */
+  .pub-card{border-left:4px solid var(--color-accent)}
+  .pub-card h3{font-size:1rem;margin-bottom:6px}
+  .pub-card .authors{font-size:0.85rem;color:#5b5f77;margin-bottom:6px}
+  .pub-card .venue{font-style:italic;color:var(--color-accent);font-weight:600;margin-bottom:8px}
+  .scholar-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--color-accent);font-weight:600;font-size:0.95rem}
+  .scholar-link:hover{color:var(--color-dark)}
+  /* Timeline */
+  .timeline{position:relative;padding-left:0}
+  .timeline::before{content:'';position:absolute;left:24px;top:0;bottom:0;width:2px;background:var(--color-light)}
+  .tl-item{position:relative;padding-left:64px;margin-bottom:28px}
+  .tl-item::before{content:'';position:absolute;left:18px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--color-accent);border:3px solid var(--color-white);box-shadow:0 0 0 3px var(--color-bg)}
+  .tl-date{font-size:0.78rem;font-weight:700;color:var(--color-accent);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+  .tl-item h3{font-size:1rem;margin-bottom:4px;color:var(--color-dark)}
+  .tl-item .org{font-weight:600;color:#434866;font-size:0.92rem;display:block;margin-bottom:4px}
+  .tl-item .loc{font-size:0.82rem;color:var(--color-light);margin-bottom:7px}
+  .tl-item p{font-size:0.9rem;color:#5b5f77;margin:0 0 7px}
+  .tl-item ul{list-style:none;padding-left:0}
+  .tl-item ul li{font-size:0.88rem;color:#5b5f77;margin-bottom:4px;padding-left:13px;position:relative}
+  .tl-item ul li::before{content:'\2013';position:absolute;left:0;color:var(--color-accent);font-weight:700}
+  .caveat{font-size:0.78rem;color:var(--color-accent);font-style:italic;margin-top:6px}
+  /* Honors */
+  .honors-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .honor-card{background:var(--color-dark-secondary);color:var(--color-white);border:none;padding:20px;border-radius:var(--radius)}
+  .honor-card h4{font-size:0.95rem;margin-bottom:6px}
+  .honor-card ul{list-style:none;padding-left:0}
+  .honor-card li{font-size:0.85rem;color:#c9d2ec;margin-bottom:5px}
+  /* Contact */
+  .contact-wrap{max-width:560px;margin:0 auto;text-align:center}
+  .contact-card{background:var(--color-dark);color:var(--color-white);padding:36px;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .contact-card h2{color:var(--color-white);font-size:1.8rem;margin-bottom:12px}
+  .contact-card p{color:#c9d2ec;margin-bottom:20px;font-size:1rem}
+  .contact-item{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:14px}
+  .contact-item .icon{width:32px;height:32px;border-radius:50%;background:rgba(186,197,220,0.15);color:var(--color-light);display:flex;align-items:center;justify-content:center;font-size:0.9rem}
+  .contact-item a{color:var(--color-light);font-weight:600}
+  .contact-item a:hover{color:var(--color-white)}
+  .socials{display:flex;justify-content:center;gap:14px;margin-top:24px}
+  .socials a{width:36px;height:36px;border-radius:50%;border:1px solid var(--color-light);color:var(--color-light);display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all .2s ease}
+  .socials a:hover{border-color:var(--color-white);color:var(--color-white);background:var(--color-white);color:var(--color-dark)}
+  /* Footer */
+  footer{padding:32px 24px;border-top:1px solid var(--color-light);text-align:center;color:var(--color-accent);font-size:0.85rem}
+</style>
+</head>
+<body>
+
+<a href="#content" class="skip-to-content">Skip to content</a>
+
+<header>
+  <div class="header-inner container">
+    <a href="#" class="brand" aria-label="Home">Avni Tambi, MBBS</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">&#9776;</button>
+    <nav id="site-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#honors">Honors &amp; Training</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- Home / Hero -->
+  <section id="home" class="hero">
+    <div class="photo">
+      <img src="Files/Avni_headshot.png" alt="Professional headshot of Avni Tambi">
+    </div>
+    <div class="hero-text">
+      <h1>Avni Tambi, MBBS</h1>
+      <span class="tag">Cardiac Electrophysiology Researcher at Penn Medicine</span>
+      <p>Medical graduate and clinical researcher focused on cardiovascular medicine, internal medicine, critical care, and global health.</p>
+      <div class="cta-group">
+        <a href="#research" class="btn btn-primary">Explore Research</a>
+        <a href="mailto:avni.tambi@gmail.com" class="btn btn-outline">Contact</a>
+        <a href="https://www.linkedin.com/in/avni-tambi/" class="btn btn-linkedin" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>About</h2>
+        <p>Medical graduate &amp; clinical researcher in cardiac electrophysiology at Penn Medicine</p>
+      </div>
+      <div class="two-col">
+        <div class="bio">
+          <p>Avni Tambi is a medical graduate and researcher in the Cardiac Electrophysiology Lab at the Hospital of the University of Pennsylvania. Her work involves clinical data analysis, arrhythmias, device therapy outcomes, and cardiovascular conditions. She graduated from the Mahatma Gandhi Institute of Medical Sciences with top academic honors and has clinical experience across medical and surgical specialties, including emergency and critical care. Her broader interests include global health, medical education, and translating research into improved patient outcomes.</p>
+          <div class="affiliation">
+            <strong>Hospital of the University of Pennsylvania (HUP)</strong>
+            Cardiac Electrophysiology Lab &bull; Department of Cardiovascular Medicine, Perelman School of Medicine<br>
+            Philadelphia, Pennsylvania, United States
+          </div>
+        </div>
+        <aside class="sidebar">
+          <h4>Skills</h4>
+          <ul class="skill-list">
+            <li>Clinical research design &amp; data analysis</li>
+            <li>Statistical analysis support</li>
+            <li>Academic &amp; scientific writing</li>
+            <li>REDCap; clinical data management</li>
+            <li>Patient assessment &amp; acute care</li>
+            <li>Evidence-based medicine</li>
+            <li>Canva; Mendeley; educational technology</li>
+          </ul>
+          <h4 style="margin-top:18px">Languages</h4>
+          <ul class="skill-list">
+            <li>English</li>
+            <li>Hindi</li>
+            <li>Marathi</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research">
+    <div class="container">
+      <div class="section-head">
+        <h2>Research Interests</h2>
+        <p>Themes informing current clinical research work at Penn Medicine</p>
+      </div>
+      <p class="research-intro">Researcher, Cardiac Electrophysiology Lab, Hospital of the University of Pennsylvania (June 2026 – Present). Clinical research using large-scale cardiac electrophysiology datasets to investigate arrhythmias, device therapy outcomes, and related cardiovascular conditions; data extraction, cleaning, and analysis; support for study design, statistical analyses, and manuscript preparation.</p>
+      <div class="grid interest-grid">
+        <div class="card interest-item">
+          <h4>Cardiac electrophysiology</h4>
+          <p>Arrhythmias, device therapy outcomes, cardiovascular conditions.</p>
+        </div>
+        <div class="card interest-item">
+          <h4>Clinical outcomes research</h4>
+          <p>Retrospective and prospective studies, clinical data quality, study design, statistical analysis.</p>
+        </div>
+        <div class="card interest-item">
+          <h4>Internal medicine &amp; critical care</h4>
+          <p>Clinical interests informed by internship and ER/ICU exposure.</p>
+        </div>
+        <div class="card interest-item">
+          <h4>Global &amp; population health</h4>
+          <p>Disease burden, epidemiological analysis, population health metrics.</p>
+        </div>
+        <div class="card interest-item">
+          <h4>Rural health &amp; preventive care</h4>
+          <p>Community-based data collection and health education.</p>
+        </div>
+        <div class="card interest-item">
+          <h4>Global healthcare education</h4>
+          <p>Institutional collaboration, resource sharing, workforce development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-head">
+        <h2>Experience</h2>
+        <p>Professional and research appointments</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">June 2026 &ndash; Present</span>
+          <h3>Researcher</h3>
+          <span class="org">Hospital of the University of Pennsylvania (HUP)</span>
+          <span class="loc">Cardiac Electrophysiology Lab &bull; Department of Cardiovascular Medicine &bull; Philadelphia, PA</span>
+          <ul>
+            <li>Clinical research using large-scale cardiac electrophysiology datasets.</li>
+            <li>Data extraction, cleaning, management, and analysis.</li>
+            <li>Study design, statistical analyses, manuscript preparation.</li>
+            <li>Collaboration with faculty investigators and multidisciplinary teams.</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">December 2026 &ndash; Present</span>
+          <h3>Program Manager</h3>
+          <span class="org">Global Health Education and Training (GHET) Registry</span>
+          <span class="loc">United States</span>
+          <p>Strengthening global healthcare education through institutional collaboration, resource sharing, and workforce development.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">December 2025 &ndash; Present</span>
+          <h3>GBD Collaborator</h3>
+          <span class="org">Institute for Health Metrics and Evaluation (IHME)</span>
+          <span class="loc">Global</span>
+          <p>Global health research on disease burden and population health metrics; data synthesis, epidemiological analysis, evidence-based policy reporting.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">Started October 2025</span>
+          <h3>Junior Research Fellow</h3>
+          <span class="org">APAR Health</span>
+          <span class="loc">Gurugram, Haryana, India</span>
+          <p>Public health and clinical research projects; data-driven healthcare improvement and clinical trial support.</p>
+          <p class="caveat">End date requires confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <div class="section-head">
+        <h2>Education</h2>
+        <p>Medical training</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="meta">Degree &bull; 2019 &ndash; 2025</span>
+          <h3>Bachelor of Medicine, Bachelor of Surgery (MBBS)</h3>
+          <p class="org">Mahatma Gandhi Institute of Medical Sciences (MGIMS)</p>
+          <p class="loc">Sevagram, Maharashtra, India</p>
+          <ul>
+            <li>Overall Best Student of the Class (Final Year Topper)</li>
+            <li>Gold Medal &mdash; General Medicine; Medals &mdash; Pathology; Community Medicine</li>
+            <li>Subject distinctions: Pathology; Community Medicine; Otolaryngology; Ophthalmology; Forensic Medicine &amp; Toxicology; General Surgery; Obstetrics &amp; Gynecology</li>
+            <li>Student Council Sports Head (2021&ndash;2022)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="meta">Internship &bull; Apr 2024 &ndash; Apr 2025</span>
+          <h3>Medical Internship</h3>
+          <p class="org">Kasturba Hospital, MGIMS</p>
+          <p class="loc">Sevagram, Maharashtra, India</p>
+          <ul>
+            <li>Rotations: Internal Medicine; General Surgery; Pediatrics; Obstetrics &amp; Gynecology; Psychiatry; Orthopedics; Anesthesia; Ophthalmology; Otolaryngology; Dermatology; Community Medicine.</li>
+            <li>Significant ER and ICU exposure.</li>
+            <li>Clinical skills: patient assessment, acute care, emergency stabilization, case presentations, bedside procedures.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honors & Training -->
+  <section id="honors">
+    <div class="container">
+      <div class="section-head">
+        <h2>Honors &amp; Training</h2>
+        <p>Awards, certifications, workshops, and community engagement</p>
+      </div>
+      <div class="grid honors-grid">
+        <div class="card honor-card">
+          <h4>Scholarships &amp; Awards</h4>
+          <ul>
+            <li>IGP Tata Trust Scholarship</li>
+            <li>Overall Best Student of the Class, MBBS (Final Year Topper)</li>
+            <li>Gold Medal &mdash; General Medicine</li>
+            <li>Medal &mdash; Pathology; Medal &mdash; Community Medicine</li>
+          </ul>
+        </div>
+        <div class="card honor-card">
+          <h4>Certifications</h4>
+          <ul>
+            <li>ACRP ICH GCP E6 (R3) &mdash; Good Clinical Practice &bull; June 2026</li>
+            <li>CITI Human Research &mdash; Biomedical Research Basic Course, UPenn &bull; July 2026</li>
+          </ul>
+        </div>
+        <div class="card honor-card">
+          <h4>Workshops &amp; Courses</h4>
+          <ul>
+            <li>SANKALP Workshop on Clinical Trial Practices &bull; Nov 2025</li>
+            <li>Basic Neonatal Resuscitation Workshop &bull; Sep 2023</li>
+            <li>Social Determinants of Health &mdash; TUFH &bull; 2021&ndash;22</li>
+            <li>Data Management in Clinical Research &mdash; Vanderbilt (Coursera)</li>
+          </ul>
+        </div>
+        <div class="card honor-card">
+          <h4>Community Engagement</h4>
+          <ul>
+            <li>Village Adoption Program, MGIMS &bull; 2019&ndash;2024</li>
+            <li>Igniting Insights Program &mdash; student mentorship &bull; 2021&ndash;22</li>
+            <li>Student Council Sports Head, MGIMS &bull; 2021&ndash;22</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section id="publications">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Publications</h2>
+        <p>Verified via Google Scholar</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card pub-card">
+          <h3>Integrating Clinical Trials into Clinical Care: Aligning Patient and Physician Perspectives</h3>
+          <div class="authors">A Tambi, R Aggarwal, A Keshari, K Sharma</div>
+          <div class="venue">Indian Journal of Public Health Research &amp; Development 17 (3) &bull; 2026</div>
+        </article>
+        <article class="card pub-card">
+          <h3>Global, regional, and national burden of exposure to chewing tobacco, 1990&ndash;2023</h3>
+          <div class="authors">GF Gil, JA Anderson, X Dai, LS Flor, OJ McElvaney, BW Morgan, <i>et al.</i></div>
+          <div class="venue">The Lancet Global Health 14 (11) &bull; 2026</div>
+        </article>
+        <article class="card pub-card">
+          <h3>Global, regional, and national burden of tuberculosis and MDR-TB by HIV status, 1990&ndash;2023</h3>
+          <div class="authors">JR Ledesma, M Zhang, MF Liew, <i>et al.</i></div>
+          <div class="venue">The Lancet Infectious Diseases &bull; 2026</div>
+        </article>
+      </div>
+      <a href="https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AD5itAqCrCS8q2VVN3crNRbYT2dQ_agycvK1gm-q0UnLbM1IuZvpIAqN7VeS4LScQI9mIYuS2qvf1GJ7k-DJpjfpHVAGlefV35_a8Ui_0bay&user=YnNKeTcAAAAJ" class="scholar-link" target="_blank" rel="noopener">View full profile on Google Scholar &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <h2>Contact</h2>
+        <p>I welcome opportunities to collaborate on cardiovascular research, clinical outcomes research, global health, and healthcare education.</p>
+        <div class="contact-item">
+          <div class="icon">&#9993;</div>
+          <a href="mailto:avni.tambi@gmail.com">avni.tambi@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <div class="icon">&#128205;</div>
+          <a href="https://www.linkedin.com/in/avni-tambi/" target="_blank" rel="noopener">linkedin.com/in/avni-tambi</a>
+        </div>
+        <div class="contact-item">
+          <div class="icon">&#127968;</div>
+          <span>Philadelphia, Pennsylvania, United States</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    &copy; <span id="year"></span> Avni Tambi, MBBS. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  (function(){
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var toggle = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('site-nav');
+    if(toggle && nav){
+      toggle.addEventListener('click', function(){
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open);
+      });
+      nav.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+    var sections = document.querySelectorAll('section[id]');
+    var links = document.querySelectorAll('nav a');
+    function onScroll(){
+      var pos = window.pageYOffset + 120;
+      var current = null;
+      sections.forEach(function(sec){
+        if(sec.offsetTop <= pos && sec.offsetTop + sec.offsetHeight > pos){
+          current = sec.getAttribute('id');
+        }
+      });
+      links.forEach(function(link){
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    }
+    window.addEventListener('scroll', onScroll);
+    onScroll();
+  })();
+</script>
+
+</body>
+</html>
